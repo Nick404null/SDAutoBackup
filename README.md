@@ -22,3 +22,13 @@
 2. 由於本版本採用個人簽名（未經 Apple 公證），首次開啟前請打開「終端機 (Terminal)」，貼上並執行以下指令以解除 macOS 隔離標記：
    ```bash
    xattr -cr /Applications/SDAutoBackup.app
+前往「應用程式」雙擊開啟 SDAutoBackup，並按系統提示允許「可移除卷宗」及系統通知權限。
+
+## 私隱與免責聲明
+-零資料收集：本軟件不設任何遠端統計或追蹤伺服器，所有備份紀錄、白名單與檔案指紋僅保存於本機 SQLite 資料庫。
+
+-最小雲端權限：Google Drive 登入採用 OAuth 2.0 PKCE 流程，憑證加密保存於 macOS 鑰匙圈（Keychain）。本軟件僅申請非敏感的 drive.file 權限，只存取由本軟件建立的專屬目錄，不會讀取或修改雲端內其他既有檔案。
+
+-免責聲明：本軟件按「現狀（AS-IS）」提供，不附帶任何明示或暗示保證。在格式化（Format）或清除記憶卡前，請務必自行核實本機及雲端備份完整無誤；開發者不對任何資料遺失承擔責任。
+
+商標聲明：本軟件為獨立開發的第三方工具，與 Google LLC 及 Apple Inc. 並無從屬、贊助或官方合作關係。Google Drive™ 為 Google LLC 之商標；macOS® 為 Apple Inc. 之註冊商標。
