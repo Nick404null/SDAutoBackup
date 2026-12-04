@@ -16,7 +16,7 @@
 
 ## 下載與安裝
 
-請前往 [**Releases 頁面**](https://github.com/<你的帳號>/<倉庫名稱>/releases/latest) 下載最新版本 `.dmg` 安裝檔。
+請前往 [**Releases 頁面**](https://github.com/Nick404null/SDAutoBackup/releases/latest) 下載最新版本 `.dmg` 安裝檔。
 
 1. 雙擊開啟 `SDAutoBackup-1.0.0.dmg`，將 `SDAutoBackup.app` 拖曳至「應用程式 (Applications)」資料夾。
 2. 由於本版本採用個人簽名（未經 Apple 公證），首次開啟前請打開「終端機 (Terminal)」，貼上並執行以下指令以解除 macOS 隔離標記：
